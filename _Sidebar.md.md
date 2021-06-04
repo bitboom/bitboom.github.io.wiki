@@ -1,5 +1,5 @@
 # os
-### coredump
+### [coredump](https://github.com/bitboom/bitboom.github.io/wiki/Coredump.md)
 
 # rust
 ### cargo
